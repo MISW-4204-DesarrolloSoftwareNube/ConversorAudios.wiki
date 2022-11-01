@@ -1,3 +1,3 @@
 | Entrega       | Evidencia                       | 
 |----------------|------------------------------|
-| Entrega 1   |  [Ver video]() |
+| Entrega 2   |  [Ver video]() |
