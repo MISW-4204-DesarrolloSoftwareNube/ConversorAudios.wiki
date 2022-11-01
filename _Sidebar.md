@@ -7,7 +7,7 @@
 -------------------
 ### Entrega 2
 * [Análisis de Capacidad](Análisis-de-Capacidad-Entrega-2)
-* [Documento de Arquitectura](Documento-de-Arquitectura_Entrega-2)
+* [Documento de Arquitectura](Documento-de-Arquitectura-Entrega-2)
 * [Manual para Instalar Repositorio](Manual-para-Instalar-Repositorio_Entrega2)
 * [Plan de Pruebas](Plan-de-Pruebas_Entrega2)
 * [Video Entregas](Video-Entrega2)
