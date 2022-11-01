@@ -1,0 +1,27 @@
+Mainwebserver:
+Paso 0:
+	Ver si esta montada la unidad: df -h
+	sino lo esta, montarla:
+	sudo mount 10.128.0.6:/var/nfs/general /nfs/general
+Paso 1:
+	/home/ConversorAudios$./cloud_sql_proxy -instances=proyectouniandescoversor:us-central1:dbconversorarchivos=tcp:5432 -credential_file=$GOOGLE_APPLICATION_CREDENTIALS &
+Paso 2:
+	flask run -h 0.0.0.0 -p 5000
+nfsmachine:
+Validar informacio nen la ruta: /var/nfs/general
+brokerwebserver:
+	Ver si esta montada la unidad: df -h
+	sino lo esta, montarla:
+	sudo mount 10.128.0.6:/var/nfs/general /nfs/general
+	validar si esta ejecutandose el broker:
+	redis-server
+	celery -A celery_app worker -B --loglevel INFO
+dbconversorarchivos:
+- conectarse a la bd
+gcloud sql connect dbconversorarchivos --user=postgres
+ver las tablas
+\df
+consulta tareas:
+select * from task;
+cambiar permisos:
+sudo chown gcastro0102:gcastro0102 micro1_batch/
