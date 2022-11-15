@@ -1,8 +1,5 @@
-brokerwebserver:
-	Ver si esta montada la unidad: df -h
-	sino lo esta, montarla:
-	sudo mount 10.128.0.6:/var/nfs/general /nfs/general
-	validar si esta ejecutandose el broker:
+**brokerwebserver:**
+	Validar si esta ejecutandose el broker:
 	redis-server
 	celery -A celery_app worker -B --loglevel INFO
 dbconversorarchivos:
@@ -12,5 +9,32 @@ ver las tablas
 \df
 consulta tareas:
 select * from task;
-cambiar permisos:
-sudo chown gcastro0102:gcastro0102 micro1_batch/
+
+**Comandos de los servicios web en caso de que presente falla, ejecutar en las instancias autoescaladas**
+
+**-Comando para cloud-sql-proxy:**    
+**-Ver el estado**
+    systemctl status cloud-sql-proxy.service
+    
+**-Detener proceso:**
+    sudo systemctl stop cloud-sql-proxy.service
+    
+**-Iniciar el proceso:**
+    sudo systemctl start cloud-sql-proxy.service  
+  
+**-Reiniciar el proceso:**
+    sudo systemctl restart cloud-sql-proxy.service
+
+**Comando para Servicio Flask en puerto 80:**    
+**-Ver el estado**
+    systemctl status flask-service.service   
+ 
+**-Detener proceso:**
+    sudo systemctl stop flask-service.service
+    
+**-Iniciar el proceso:**
+    sudo systemctl start flask-service.service 
+   
+**-Reiniciar el proceso:**
+    sudo systemctl restart flask-service.service
+
