@@ -18,3 +18,10 @@
 * [Manual para Instalar Repositorio](Manual-para-Instalar-Repositorio-Entrega-3)
 * [Plan de Pruebas](Plan-de-Pruebas-Entrega-3)
 * [Video Entregas](Video-Entrega-3)
+-------------------
+### Entrega 4
+* [Análisis de Capacidad](Análisis-de-Capacidad-Entrega-4)
+* [Documento de Arquitectura](Documento-de-Arquitectura-Entrega-4)
+* [Manual para Instalar Repositorio](Manual-para-Instalar-Repositorio-Entrega-4)
+* [Plan de Pruebas](Plan-de-Pruebas-Entrega-4)
+* [Video Entregas](Video-Entrega-4)
