@@ -1,0 +1,39 @@
+**brokerwebserver:**
+	Validar si esta ejecutandose el broker:
+	redis-server
+	celery -A celery_app worker -B --loglevel INFO
+dbconversorarchivos:
+- conectarse a la bd
+gcloud sql connect dbconversorarchivos --user=postgres
+ver las tablas
+\df
+consulta tareas:
+select * from task;
+
+**Comandos de los servicios web en caso de que presente falla, ejecutar en las instancias autoescaladas**
+
+**-Comando para cloud-sql-proxy:**    
+**-Ver el estado**
+    systemctl status cloud-sql-proxy.service
+    
+**-Detener proceso:**
+    sudo systemctl stop cloud-sql-proxy.service
+    
+**-Iniciar el proceso:**
+    sudo systemctl start cloud-sql-proxy.service  
+  
+**-Reiniciar el proceso:**
+    sudo systemctl restart cloud-sql-proxy.service
+
+**Comando para Servicio Flask en puerto 80:**    
+**-Ver el estado**
+    systemctl status flask-service.service   
+ 
+**-Detener proceso:**
+    sudo systemctl stop flask-service.service
+    
+**-Iniciar el proceso:**
+    sudo systemctl start flask-service.service 
+   
+**-Reiniciar el proceso:**
+    sudo systemctl restart flask-service.service
