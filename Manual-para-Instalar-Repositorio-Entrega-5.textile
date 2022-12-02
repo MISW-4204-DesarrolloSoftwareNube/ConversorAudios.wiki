@@ -1,0 +1,15 @@
+**dbconversorarchivos:**
+- conectarse a la bd
+gcloud sql connect dbconversorarchivos --user=postgres
+ver las tablas
+\df
+consulta tareas:
+select * from task;
+
+**Shell**
+- cd ConversorAudios
+gcloud app deploy
+
+-cd servicioPubSubConversor
+gcloud app deploy
+
