@@ -1,3 +1,3 @@
 | Entrega       | Evidencia                       | 
 |----------------|------------------------------|
-| Entrega 5   |    [Ver Documento]()|
+| Entrega 5   |    [Ver Documento](https://github.com/MISW-4204-DesarrolloSoftwareNube/ConversorAudios/files/10138055/Proyecto.1.Entrega.5.-.Plan.de.pruebas.pdf)|
